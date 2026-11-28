@@ -166,12 +166,12 @@ def fig2_drying_moisture(data_dir, out_dir):
 
 
 # ══════════════════════════════════════════════════════════════════════════════
-# Fig 3  —  Aromatic pathways  (movement2, sheet: Tabla_2_3_aroma)
+# Fig 3  —  Aromatic pathways  (movement4, sheet: Aromatic pathways)
 # Columnas: species | A_M | A_L | A_G | A_S | A_rel_M | A_rel_L | A_rel_G | A_rel_S | R_aroma | R_aroma_PCA
 # ══════════════════════════════════════════════════════════════════════════════
 def fig3_aromatic_pathways(data_dir, out_dir):
-    rows = wb_rows(os.path.join(data_dir, "movement2_aroma_results_v2.xlsx"),
-                   "Tabla_2_3_aroma", skip=1)
+    rows = wb_rows(os.path.join(data_dir, "movement4_optimization_results.xlsx"),
+                   "Aromatic pathways", skip=1)
     data = [r for r in rows if r[0] is not None]
 
     channels    = ["Maillard", "Lipidic", "Caramelization", "Sulfur"]
